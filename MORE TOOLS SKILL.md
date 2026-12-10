@@ -56,4 +56,4 @@ Obifuscation Mode
 • the mode that user wants to Obifuscate the code in the file it has Wearedevs Obifuscation Method (uses the Wearedevs Obifuscation Method)
 
 output
-• where the file will appear to download it (only appear the obifuscated code file)
+• where the file will appear to download it (only appear the obifuscated code file) the ai wont send the code in the chat it will send in the output part in the Obifuscation Tab and not in chat
