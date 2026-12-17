@@ -1,3 +1,3 @@
-# About The Repository
+# About This Branch
 
-main repositories for all things Tht I do Such As Scripts Websites And Stuffs Like That, It All Stays On Branches Each Branches With Its Functions And Objective.
+This is a Roblox Script Hub There Will Be The Main Code In One File. It will be a long file because there will be support for other games
