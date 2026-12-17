@@ -1,3 +1,3 @@
-# About The Repository
+# About This Branch
 
-main repositories for all things Tht I do Such As Scripts Websites And Stuffs Like That, It All Stays On Branches Each Branches With Its Functions And Objective.
+Where Images That i Upload Is 
