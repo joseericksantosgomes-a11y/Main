@@ -209,7 +209,7 @@ class MainActivity : Activity() {
             textSize = 14f
             setTextColor(Color.WHITE)
             setHintTextColor(mutedColor)
-            singleLine = true
+            setSingleLine(true)
             background = null
             importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
             addTextChangedListener(object : TextWatcher {
