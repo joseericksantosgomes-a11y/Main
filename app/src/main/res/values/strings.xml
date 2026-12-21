@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Vela</string>
+    <string name="brand_initial">V</string>
+    <string name="brand_tagline">JANELAS DO SEU JEITO</string>
+    <string name="eyebrow">SEU ESPAÇO MULTITAREFA</string>
+    <string name="headline">Seus apps,\nno seu ritmo.</string>
+    <string name="intro">Encontre e abra seus aplicativos em um só lugar.</string>
+    <string name="refresh_apps">Atualizar lista de aplicativos</string>
+    <string name="list_updated">Lista atualizada</string>
+    <string name="windows_badge">JANELAS</string>
+    <string name="info_title">Seu Android, suas regras.</string>
+    <string name="info_description">Abra um app por aqui. A exibição em janela e os controles de minimizar ou fechar dependem do sistema do aparelho.</string>
+    <string name="how_it_works">Como funciona  →</string>
+    <string name="apps_heading">Seus aplicativos</string>
+    <string name="search_apps">Buscar aplicativo</string>
+    <string name="apps_icon">▦</string>
+    <string name="apps_tab">Aplicativos</string>
+    <string name="about_icon">i</string>
+    <string name="about_tab">Sobre</string>
+    <string name="no_apps_installed">Nenhum aplicativo compatível foi encontrado neste aparelho.</string>
+    <string name="no_apps_match">Nenhum app encontrado. Tente outro nome.</string>
+    <string name="open_app_description">Abrir %1$s</string>
+    <string name="cannot_open_app">Não foi possível abrir %1$s.</string>
+    <string name="app_unavailable">O app não está disponível para abertura.</string>
+    <string name="android_blocked_app">O Android não permitiu abrir este app.</string>
+    <string name="window_support_title">Janelas no Android</string>
+    <string name="window_support_message">O Vela encontra e abre seus aplicativos. A possibilidade de abrir em janela, minimizar ou fechar uma janela de outro app é controlada pelo Android e pelo fabricante do aparelho. A disponibilidade e os gestos variam por dispositivo.</string>
+    <string name="got_it">Entendi</string>
+    <plurals name="app_count">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+</resources>
